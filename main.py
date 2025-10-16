@@ -192,9 +192,6 @@ def main():
                 with st.spinner("Processing your documents..."):
                     add_to_db(pdf_docs)
                     st.success(":file_folder: Documents successfully added to the database!")
-
-    # Sidebar Footer
-    st.sidebar.write("Built with ❤️ by [Charan](https://www.linkedin.com/in/codewithcharan/)")
              
 if __name__ == "__main__":
     main()
